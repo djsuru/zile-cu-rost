@@ -1,0 +1,20 @@
+{
+  "id": "/zile-cu-rost/",
+  "name": "Zile cu rost — calendarul familiei",
+  "short_name": "Zile cu rost",
+  "description": "Calendarul familiei pentru pași frumoși, zi de zi.",
+  "lang": "ro-RO",
+  "start_url": "/zile-cu-rost/",
+  "scope": "/zile-cu-rost/",
+  "display": "standalone",
+  "background_color": "#f4f3ed",
+  "theme_color": "#236b67",
+  "icons": [
+    {
+      "src": "/zile-cu-rost/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
